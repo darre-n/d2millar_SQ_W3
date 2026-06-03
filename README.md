@@ -33,26 +33,26 @@ The console will show any errors in your sketch.
 
 ## Assets
 
-| File                                        | Source                                              |
-| ------------------------------------------- | --------------------------------------------------- |
-| `assets/sounds/punch_1.wav` – `punch_9.wav` | Punch SFX — OpenGameArt.org                         |
-| `assets/sounds/win_sound.mp3`               | musicstuffs, Win — Envato Elements                  |
-| `assets/sounds/portal_soundtrack.mp3`       | Kelly Bailey, Subject Name Here — Portal Soundtrack |
-| `assets/images/Wheatley.png`                | Wheatley character image — Wikipedia (Portal)       |
-| `assets/images/Glados.png`                  | GLaDOS character image — The Portal Wiki            |
-| `assets/images/portal_bg.jpeg`              | Portal dark wallpaper — wallpaper.mob.org           |
+| File                                        | Source                                                  |
+| ------------------------------------------- | ------------------------------------------------------- |
+| `assets/sounds/punch_1.wav` – `punch_9.wav` | Punch SFX — OpenGameArt.org [1]                         |
+| `assets/sounds/win_sound.mp3`               | musicstuffs, Win — Envato Elements [2]                  |
+| `assets/sounds/portal_soundtrack.mp3`       | Kelly Bailey, Subject Name Here — Portal Soundtrack [3] |
+| `assets/images/Wheatley.png`                | Wheatley character image — Wikipedia (Portal) [4]       |
+| `assets/images/Glados.png`                  | GLaDOS character image — The Portal Wiki [5]            |
+| `assets/images/portal_bg.jpeg`              | Portal dark wallpaper — wallpaper.mob.org [6]           |
 
 ## References
 
-Punch SFX. n.d. OpenGameArt.org. Retrieved May 1, 2026, from https://opengameart.org/content/punch-sfx
+[1] Punch SFX. n.d. OpenGameArt.org. Retrieved May 1, 2026, from https://opengameart.org/content/punch-sfx
 
-Wikipedia. n.d. File:Wheatley.png. Retrieved May 27, 2026, from https://en.wikipedia.org/wiki/Wheatley_%28Portal%29#/media/File:Wheatley.png
+[2] musicstuffs. 2026. _Win_. Sound effect. Envato Elements. Retrieved May 27, 2026 from Envato Elements
 
-The Portal Wiki. n.d. _GLaDOS_. Retrieved May 27, 2026, from https://
+[3] Kelly Bailey. 2007. _Subject Name Here_. In _Portal Soundtrack_. Valve Corporation. Retrieved May 27, 2026 from Khinsider Portal Soundtrack Archive
+
+[4] Wikipedia. n.d. File:Wheatley.png. Retrieved May 27, 2026, from https://en.wikipedia.org/wiki/Wheatley_%28Portal%29#/media/File:Wheatley.png
+
+[5] The Portal Wiki. n.d. _GLaDOS_. Retrieved May 27, 2026, from https://
 theportalwiki.com/wiki/GLaDOS
 
-Mob.org. n.d. Portal Dark Wallpaper. Retrieved May 27, 2026, from https://wallpaper.mob.org/pc/image/video_game-portal-dark-171327.html
-
-musicstuffs. 2026. _Win_. Sound effect. Envato Elements. Retrieved May 27, 2026 from Envato Elements
-
-Kelly Bailey. 2007. _Subject Name Here_. In _Portal Soundtrack_. Valve Corporation. Retrieved May 27, 2026 from Khinsider Portal Soundtrack Archive
+[6] Mob.org. n.d. Portal Dark Wallpaper. Retrieved May 27, 2026, from https://wallpaper.mob.org/pc/image/video_game-portal-dark-171327.html
